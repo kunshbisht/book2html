@@ -1,0 +1,1 @@
+setTimeout(() => navigator.clipboard.writeText([...document.querySelectorAll('.mint-post--view')].slice(0, -1).map(e => e.outerHTML).join('\n')).then(console.log('done')), 1000);
